@@ -1,9 +1,9 @@
-version: '3.9'
 services:
   clickhouse:
-    image: docker.io/bitnami/clickhouse:23
+    image: clickhouse/clickhouse-server
     environment:
       - ALLOW_EMPTY_PASSWORD=yes
+      - CLICKHOUSE_PASSWORD=changeme
     ports:
       - '8123:8123'
     volumes:
